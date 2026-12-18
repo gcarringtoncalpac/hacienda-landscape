@@ -1,8 +1,8 @@
 ---
 import "../styles/global.css";
 
-const siteTitle = "Hacienda Landscape | Thoughtful Landscaping in San Luis Obispo, CA";
-const description = "Explore Hacienda Landscape, a Central Coast landscaping concept focused on drought-conscious gardens, native planting, patios, and outdoor living in San Luis Obispo, California.";
+const siteTitle = "Landscaping San Luis Obispo, CA | Hacienda Landscape";
+const description = "Explore landscaping ideas and services in San Luis Obispo, CA. Hacienda Landscape is a landscaping website concept covering garden design, planting, drought-tolerant landscaping, patios, and outdoor living on the Central Coast.";
 const currentYear = new Date().getFullYear();
 ---
 <!doctype html>
@@ -10,115 +10,165 @@ const currentYear = new Date().getFullYear();
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#f4f0e7" />
+    <meta name="theme-color" content="#ffffff" />
     <title>{siteTitle}</title>
     <meta name="description" content={description} />
     <meta name="robots" content="index,follow" />
     <link rel="canonical" href="https://hacienda-landscape.pages.dev/" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="preconnect" href="https://images.unsplash.com" />
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
       <a class="brand" href="#top" aria-label="Hacienda Landscape home">
-        <span class="brand-mark" aria-hidden="true">H<span>✳</span></span>
-        <span class="brand-name">Hacienda <em>Landscape</em></span>
+        <span class="brand-mark" aria-hidden="true">H</span>
+        <span class="brand-name">Hacienda <span>Landscape</span></span>
       </a>
       <button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation"><span></span><span></span></button>
       <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
-        <a href="#philosophy">Our approach</a>
         <a href="#services">Services</a>
-        <a href="#process">The process</a>
-        <a href="#contact" class="nav-cta">Start a conversation <span>↗</span></a>
+        <a href="#about">About</a>
+        <a href="#service-area">Service Area</a>
+        <a href="#contact" class="nav-cta">Request a Quote</a>
+        <a class="nav-phone" href="tel:+18055550147">805-555-0147</a>
       </nav>
     </header>
 
     <main id="main">
       <section class="hero" id="top">
-        <img class="hero-image" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=72&fm=webp" srcset="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=68&fm=webp 900w, https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=72&fm=webp 1400w" sizes="100vw" width="1400" height="900" fetchpriority="high" loading="eager" decoding="async" alt="Sunlit Mediterranean-style garden with mature trees and a stone path" />
-        <div class="hero-shade"></div>
-        <div class="hero-content">
-          <p class="eyebrow light">SAN LUIS OBISPO · CALIFORNIA</p>
-          <h1>A little more<br /><i>outside.</i></h1>
-          <p class="hero-copy">Landscapes with a sense of place. Gardens made for the Central Coast's light, seasons, and slower moments.</p>
-          <a class="button button-light" href="#services">Explore what we do <span>↓</span></a>
+        <div class="hero-copy">
+          <p class="eyebrow">LANDSCAPING IN SAN LUIS OBISPO, CALIFORNIA</p>
+          <h1>Landscaping That Makes You Feel at Home Outdoors.</h1>
+          <p>Thoughtful landscape design, planting, and outdoor improvements inspired by the Central Coast. Create a yard that looks inviting, works for your lifestyle, and makes sense for the local climate.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#contact">Request a Project Quote</a>
+            <a class="button button-outline" href="#services">Explore Landscaping Services</a>
+          </div>
+          <p class="hero-location">Serving San Luis Obispo and nearby Central Coast communities.</p>
         </div>
-        <div class="hero-note"><span class="note-line"></span><span>Rooted in the Central Coast</span></div>
-        <div class="hero-index">01 <span>/</span> 04</div>
+        <img class="hero-image" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1500&q=72&fm=webp" srcset="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=850&q=68&fm=webp 850w, https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1500&q=72&fm=webp 1500w" sizes="(max-width: 800px) 100vw, 48vw" width="1500" height="1050" fetchpriority="high" loading="eager" decoding="async" alt="Beautiful landscaped garden with green planting and a welcoming outdoor living area" />
       </section>
 
-      <section class="intro section-pad" id="philosophy">
-        <div class="intro-kicker"><span class="sun-symbol">✳</span><p class="eyebrow">A GROUNDED POINT OF VIEW</p></div>
+      <section class="intro content-width" id="about">
+        <div>
+          <p class="eyebrow">YOUR LOCAL LANDSCAPING RESOURCE</p>
+          <h2>Landscaping for the way we live on the Central Coast.</h2>
+        </div>
         <div class="intro-copy">
-          <h2>Good landscapes don't<br />ask for attention. <i>They earn it.</i></h2>
-          <p class="intro-lede">The best outdoor spaces feel as though they have always belonged. We imagine gardens that soften the edges of a home, invite you to linger, and feel at home in San Luis Obispo.</p>
-          <a class="text-link" href="#process">A thoughtful process <span>↗</span></a>
+          <p>Good landscaping does more than improve curb appeal. It creates comfortable outdoor spaces, adds structure to your yard, and makes your property more enjoyable throughout the year. In San Luis Obispo, a successful landscape should also respond to sunny afternoons, seasonal rain, coastal influence, and the water needs of the plants you choose.</p>
+          <p>Hacienda Landscape is a landscaping business concept focused on practical, attractive outdoor improvements for San Luis Obispo homes. From refreshing garden beds to planning a more complete backyard transformation, the goal is a landscape that feels natural to its setting and useful every day.</p>
         </div>
-        <div class="intro-stamp">SLO<br /><span>35° N</span></div>
       </section>
 
-      <section class="image-band" aria-label="Garden inspiration">
-        <img class="band-photo band-photo-one" src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=850&q=65&fm=webp" width="850" height="650" loading="lazy" decoding="async" alt="Layered garden planting and greenery" />
-        <div class="band-caption"><span>01 — THE FEELING</span><span>Room to breathe, room to grow.</span></div>
-        <img class="band-photo band-photo-two" src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=65&fm=webp" width="900" height="1100" loading="lazy" decoding="async" alt="Inviting outdoor living space beside a garden" />
+      <section class="services section-light" id="services">
+        <div class="content-width">
+          <div class="section-heading">
+            <p class="eyebrow">LANDSCAPING SERVICES</p>
+            <h2>Landscape services for San Luis Obispo homes.</h2>
+            <p>Whether you are updating one part of your yard or thinking about a larger outdoor project, explore common landscaping services for Central Coast properties.</p>
+          </div>
+          <div class="service-grid">
+            <article class="service-card">
+              <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=720&q=65&fm=webp" width="720" height="480" loading="lazy" decoding="async" alt="Garden beds with layered plants and greenery" />
+              <div><h3>Landscape Design &amp; Garden Planning</h3><p>Plan a front yard or backyard with a clear layout for planting areas, paths, gathering spaces, and practical everyday use. Thoughtful landscape design helps connect the home, garden, and surrounding property.</p></div>
+            </article>
+            <article class="service-card">
+              <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=720&q=65&fm=webp" width="720" height="480" loading="lazy" decoding="async" alt="Outdoor patio and garden setting" />
+              <div><h3>Landscape Installation &amp; Planting</h3><p>Bring a garden plan to life with trees, shrubs, perennials, groundcovers, and refreshed planting beds. Plant selection should consider sun exposure, soil, mature size, and the amount of ongoing care you prefer.</p></div>
+            </article>
+            <article class="service-card">
+              <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=720&q=65&fm=webp" width="720" height="480" loading="lazy" decoding="async" alt="Water-wise garden and outdoor landscaping" />
+              <div><h3>Drought-Tolerant &amp; California-Native Landscaping</h3><p>Explore water-conscious landscaping with plants suited to local conditions. California-native and drought-tolerant plant palettes can add texture and seasonal interest while helping reduce outdoor water demand once established.</p></div>
+            </article>
+            <article class="service-card">
+              <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=720&q=65&fm=webp" width="720" height="480" loading="lazy" decoding="async" alt="Comfortable outdoor living space surrounded by landscaping" />
+              <div><h3>Patios, Walkways &amp; Outdoor Living</h3><p>Make more use of your outdoor space with defined seating areas, garden paths, patio zones, and transitions between the house and yard. Good layout makes an outdoor area feel welcoming and easy to navigate.</p></div>
+            </article>
+            <article class="service-card">
+              <div class="service-icon" aria-hidden="true">✳</div>
+              <div><h3>Irrigation &amp; Water-Wise Planning</h3><p>Healthy planting starts with a plan for water. Consider efficient irrigation layouts, drip systems, sensible hydrozones, and plant groupings with similar watering needs to support a more water-conscious landscape.</p></div>
+            </article>
+            <article class="service-card">
+              <div class="service-icon" aria-hidden="true">⌂</div>
+              <div><h3>Landscape Refresh &amp; Yard Improvements</h3><p>Give an established yard a clearer look with updated planting beds, fresh groundcover, improved circulation, and targeted outdoor improvements. A focused refresh can make a property feel more cohesive without changing everything.</p></div>
+            </article>
+          </div>
+        </div>
       </section>
 
-      <section class="services section-pad" id="services">
+      <section class="why content-width">
+        <div class="why-image-wrap">
+          <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=68&fm=webp" width="1000" height="850" loading="lazy" decoding="async" alt="Mature trees and thoughtfully planted outdoor garden" />
+        </div>
+        <div class="why-copy">
+          <p class="eyebrow">A THOUGHTFUL LOCAL APPROACH</p>
+          <h2>Good landscaping starts with understanding the property.</h2>
+          <p>Every yard has its own conditions. The amount of sun, slope, soil, drainage, existing trees, and how the space is used all influence what will work well. Taking time to understand those details can help avoid mismatched plants and make the finished landscape more functional.</p>
+          <ul>
+            <li>Plant choices that consider the Central Coast climate</li>
+            <li>Outdoor layouts designed around how you use your yard</li>
+            <li>Water-conscious planting and irrigation considerations</li>
+            <li>Practical improvements for front yards, backyards, and garden beds</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="service-area section-light" id="service-area">
+        <div class="content-width area-inner">
+          <div>
+            <p class="eyebrow">LOCAL LANDSCAPING &amp; SERVICE AREA</p>
+            <h2>Landscaping in San Luis Obispo and nearby communities.</h2>
+          </div>
+          <div>
+            <p>San Luis Obispo County includes a range of landscapes, from sunny inland yards to cooler coastal neighborhoods. Landscaping plans should account for local exposure, seasonal conditions, and the character of each property.</p>
+            <p>This sample service-area list highlights San Luis Obispo and nearby Central Coast communities:</p>
+            <ul class="area-list">
+              <li>San Luis Obispo</li><li>Los Osos</li><li>Morro Bay</li><li>Avila Beach</li><li>Pismo Beach</li><li>Arroyo Grande</li><li>Grover Beach</li><li>Edna Valley</li>
+            </ul>
+            <p class="small-note">Service availability for this fictional demonstration business has not been established.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="faq content-width">
         <div class="section-heading">
-          <div><p class="eyebrow">WHAT WE CAN IMAGINE</p><h2>Make room for<br /><i>the good stuff.</i></h2></div>
-          <p class="section-aside">From the first sketch to the finishing touches, a landscape should work beautifully and feel unmistakably yours.</p>
+          <p class="eyebrow">LANDSCAPING QUESTIONS</p>
+          <h2>Frequently asked questions about landscaping.</h2>
         </div>
-        <div class="service-list">
-          <article class="service-row">
-            <span class="service-number">01</span><div><h3>Garden design &amp; planting</h3><p>Layered planting, considered structure, and seasonal color. We bring together texture, shape, and plants suited to the Central Coast climate.</p></div><span class="service-arrow">↗</span>
-          </article>
-          <article class="service-row">
-            <span class="service-number">02</span><div><h3>Drought-conscious landscapes</h3><p>Beautiful outdoor spaces that make thoughtful use of water, with climate-aware plant palettes, efficient irrigation concepts, and practical groundcovers.</p></div><span class="service-arrow">↗</span>
-          </article>
-          <article class="service-row">
-            <span class="service-number">03</span><div><h3>Patios &amp; outdoor living</h3><p>Places to gather, dine, and unwind: natural stone, pathways, seating areas, and transitions that connect home to garden.</p></div><span class="service-arrow">↗</span>
-          </article>
-          <article class="service-row">
-            <span class="service-number">04</span><div><h3>Landscape refreshes</h3><p>A considered reset for an outdoor space that needs a new rhythm—selective updates, improved planting, and details that bring it all together.</p></div><span class="service-arrow">↗</span>
-          </article>
+        <div class="faq-list">
+          <details><summary>What landscaping works well in San Luis Obispo?</summary><p>Landscaping in San Luis Obispo often benefits from plant choices suited to the local Mediterranean climate, with dry summers and seasonal winter rainfall. California-native and drought-tolerant plants, thoughtful shade, mulch, and efficient irrigation can all be part of a water-conscious plan. The right choices depend on the property's sun, soil, slope, and coastal or inland exposure.</p></details>
+          <details><summary>What is drought-tolerant landscaping?</summary><p>Drought-tolerant landscaping uses plants and design approaches that can thrive with less supplemental water once established. It may include California-native plants, Mediterranean-climate species, mulch, well-planned planting zones, and efficient irrigation. Drought-tolerant does not always mean no water or no maintenance; plants still need appropriate care while establishing.</p></details>
+          <details><summary>Are California-native plants a good choice for a Central Coast garden?</summary><p>Many California-native plants can be excellent choices for Central Coast gardens because they are adapted to regional conditions. A successful planting plan still needs to match each plant to the property's specific sunlight, soil, drainage, and watering conditions. The California Native Plant Society's San Luis Obispo chapter offers regional planting guidance.</p></details>
+          <details><summary>What should I consider before redesigning my backyard?</summary><p>Start with how you want to use the space: dining, relaxing, gardening, play, pets, or entertaining. Then consider sun and shade, privacy, drainage, existing trees, pathways, irrigation, and a realistic maintenance level. A clear list of priorities helps guide a practical landscape design.</p></details>
+          <details><summary>Can landscaping help reduce outdoor water use?</summary><p>It can. Water-conscious plant selection, grouping plants by water needs, using mulch, repairing inefficient irrigation, and considering drip irrigation can help manage outdoor water use. Results depend on the existing landscape, the design, local watering requirements, and how the garden is maintained.</p></details>
+          <details><summary>What communities are near San Luis Obispo?</summary><p>Nearby Central Coast communities include Los Osos, Morro Bay, Avila Beach, Pismo Beach, Arroyo Grande, and Grover Beach. This demonstration website lists these locations as example areas of interest, not verified operating locations for a real contractor.</p></details>
         </div>
       </section>
 
-      <section class="quote-section">
-        <img class="quote-photo" src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=65&fm=webp" width="900" height="900" loading="lazy" decoding="async" alt="Quiet garden seating area" />
-        <div class="quote-copy"><p class="eyebrow light">THE CENTRAL COAST, IN MIND</p><blockquote>“A garden should feel like an invitation, not another thing on the to-do list.”</blockquote><span class="quote-rule"></span><p class="quote-credit">A simpler way to live outdoors</p></div>
-      </section>
-
-      <section class="approach section-pad" id="process">
-        <div class="approach-heading"><p class="eyebrow">FROM FIRST HELLO TO FIRST BLOOM</p><h2>Clear steps.<br /><i>Good ground.</i></h2></div>
-        <div class="steps">
-          <article><span>01</span><h3>Listen &amp; look</h3><p>We start with the way you live, what you love, the shape of your site, and the conditions that make it unique.</p></article>
-          <article><span>02</span><h3>Shape the idea</h3><p>We develop a direction for the space—how it flows, where to gather, and which materials and plants make sense.</p></article>
-          <article><span>03</span><h3>Bring it to life</h3><p>With a clear plan in hand, the details come together: planting, paths, outdoor rooms, and the finishing touches.</p></article>
+      <section class="contact" id="contact">
+        <div class="content-width contact-inner">
+          <div>
+            <p class="eyebrow">LET'S TALK ABOUT YOUR YARD</p>
+            <h2>Have a landscaping project in mind?</h2>
+            <p>Share a little about your property and the outdoor improvements you are considering. Start a conversation about landscape design, planting, drought-tolerant landscaping, or outdoor living in the San Luis Obispo area.</p>
+          </div>
+          <div class="contact-card">
+            <h3>Contact Hacienda Landscape</h3>
+            <p><strong>Phone:</strong> <a href="tel:+18055550147">805-555-0147</a></p>
+            <p><strong>Email:</strong> <a href="mailto:hello@hacienda-landscape.example">hello@hacienda-landscape.example</a></p>
+            <a class="button button-primary" href="mailto:hello@hacienda-landscape.example?subject=Landscaping%20project%20inquiry">Request a Project Quote</a>
+            <p class="small-note">Fictional business for a student web-development project. Contact details and service claims are placeholders.</p>
+          </div>
         </div>
-      </section>
-
-      <section class="place-section">
-        <img class="place-image" src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=65&fm=webp" width="900" height="1100" loading="lazy" decoding="async" alt="Central Coast-inspired landscaped outdoor space" />
-        <div class="place-copy"><p class="eyebrow">MADE FOR THIS PLACE</p><h2>At home on<br />the <i>Central Coast.</i></h2><p>San Luis Obispo has its own kind of beauty: bright afternoons, cool coastal influence, oak-studded hills, and a deep connection to the outdoors. A successful landscape works with those conditions rather than against them.</p><p>Our sample service-area focus includes San Luis Obispo, Los Osos, Morro Bay, Avila Beach, Arroyo Grande, and nearby Central Coast communities.</p><a class="text-link" href="#contact">Tell us about your space <span>↗</span></a></div>
-      </section>
-
-      <section class="contact section-pad" id="contact">
-        <div class="contact-top"><p class="eyebrow light">YOUR OUTDOOR SPACE, NEXT CHAPTER</p><span class="contact-spark">✳</span></div>
-        <h2>Let's make<br /><i>something grow.</i></h2>
-        <div class="contact-bottom"><p>Have a garden in mind, a blank slate, or a corner that could use a little love? Start with a conversation.</p><div class="contact-actions"><a class="button button-light" href="mailto:hello@hacienda-landscape.example?subject=Landscape%20project%20inquiry">Send an inquiry <span>↗</span></a><a class="phone-link" href="tel:+18055550147">805.555.0147</a></div></div>
       </section>
     </main>
 
     <footer class="site-footer">
-      <a class="brand brand-footer" href="#top"><span class="brand-mark">H<span>✳</span></span><span class="brand-name">Hacienda <em>Landscape</em></span></a>
-      <p>Thoughtful outdoor living · San Luis Obispo, CA</p>
-      <p class="demo-note">Fictional business for a student web-development project. Contact details are placeholders.</p>
-      <a href="#top" class="back-top">BACK TO TOP ↑</a>
-      <span class="copyright">© {currentYear} HACIENDA LANDSCAPE</span>
+      <a class="brand" href="#top"><span class="brand-mark">H</span><span class="brand-name">Hacienda <span>Landscape</span></span></a>
+      <p>Landscaping website concept · San Luis Obispo, California</p>
+      <p class="small-note">Fictional demonstration business. Not an operating contractor.</p>
+      <span>© {currentYear} Hacienda Landscape</span>
     </footer>
 
     <script>
