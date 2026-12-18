@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hacienda-landscape.pages.dev/sitemap.xml
